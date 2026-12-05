@@ -1,8 +1,8 @@
 # EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
 
-## Name : REHAN JEYAN
-## Reg No : 212223040167
-## Dept : B.E / CSE
+## Name : MOHAN KRISHNA J
+## Reg No : 212223220060
+## Dept : B.Tech/IT
 
 ## Aim: 
 
